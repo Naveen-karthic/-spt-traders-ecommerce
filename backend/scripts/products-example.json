@@ -1,0 +1,42 @@
+[
+  {
+    "productName": "Tomato",
+    "itemCode": "VEG001",
+    "price": 40,
+    "discount": 0,
+    "type": "weight",
+    "description": "Fresh red tomatoes"
+  },
+  {
+    "productName": "Onion",
+    "itemCode": "VEG002",
+    "price": 30,
+    "discount": 0,
+    "type": "weight",
+    "description": "Fresh onions"
+  },
+  {
+    "productName": "Potato",
+    "itemCode": "VEG003",
+    "price": 25,
+    "discount": 0,
+    "type": "weight",
+    "description": "Fresh potatoes"
+  },
+  {
+    "productName": "Coca Cola",
+    "itemCode": "BEV001",
+    "price": 40,
+    "discount": 0,
+    "type": "unit",
+    "description": "500ml bottle"
+  },
+  {
+    "productName": "Soap",
+    "itemCode": "HHC001",
+    "price": 50,
+    "discount": 10,
+    "type": "unit",
+    "description": "Bath soap bar"
+  }
+]
