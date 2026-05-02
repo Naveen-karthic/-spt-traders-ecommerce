@@ -4,3 +4,5 @@ dist/
 build/
 uploads/
 .DS_Store
+backend/data/
+*.log
